@@ -1,0 +1,25 @@
+{
+  "name": "zentoville",
+  "version": "1.0.0",
+  "description": "Premium Brand for Real Estate, Wellness & Smart Living",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static HTML site'",
+    "deploy": "vercel"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diliparjun1/zentoville.git"
+  },
+  "keywords": [
+    "real-estate",
+    "wellness",
+    "smart-living"
+  ],
+  "author": "",
+  "license": "ISC"
+}
