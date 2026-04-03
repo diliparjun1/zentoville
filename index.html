@@ -3,39 +3,104 @@
 <head>
   <title>Zentoville – Premium Brand for Sale</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <style>
     body {
-      font-family: Arial;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e8f5e9, #ffffff);
+      color: #222;
       text-align: center;
-      padding: 50px;
-      background: #f5f7f6;
     }
-    h1 { font-size: 40px; }
-    p { font-size: 18px; color: #555; }
-    .box {
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: #1b5e20;
+    }
+
+    h2 {
+      font-weight: normal;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .card {
       background: white;
       padding: 30px;
-      border-radius: 10px;
-      display: inline-block;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
     }
-    a {
-      display: inline-block;
+
+    img {
+      width: 100%;
+      border-radius: 12px;
       margin-top: 20px;
-      padding: 10px 20px;
+    }
+
+    .price {
+      font-size: 22px;
+      margin: 20px 0;
+      color: #2e7d32;
+      font-weight: bold;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
       background: #2e7d32;
       color: white;
       text-decoration: none;
-      border-radius: 5px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .buttons a:hover {
+      background: #1b5e20;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: gray;
     }
   </style>
 </head>
+
 <body>
-  <div class="box">
-    <h1>Zentoville.com</h1>
-    <p>Premium Brand Name for Real Estate, Wellness or Startup</p>
-    <p>This domain is available for acquisition</p>
-    <a href="mailto:dilip.arjun8@gmail.com">Contact Owner</a>
+
+<div class="container">
+  <h1>Zentoville</h1>
+  <h2>Premium Brand for Real Estate, Wellness & Smart Living</h2>
+
+  <div class="card">
+    <p><strong>This domain is available for acquisition</strong></p>
+
+    <p>
+      Ideal for villa communities, gated projects, or next-gen lifestyle startups.
+    </p>
+
+    <div class="price">$2,499 (Negotiable)</div>
+
+    <!-- Replace image URL -->
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+
+    <div class="buttons">
+      <a href="mailto:dilip.arjun8@gmail.com">Email</a>
+    </div>
+
+    <div class="footer">
+      All visuals are for illustrative purposes only.
+    </div>
   </div>
+</div>
+
 </body>
 </html>
